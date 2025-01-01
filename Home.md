@@ -9,7 +9,7 @@ Welcome to HeartBioPortal's Google Summer of Code program! We're excited to work
 - [Mentor Information](Mentor-Information)
 
 ## About HeartBioPortal
-HeartBioPortal is the largest cardiovascular disease genetics database in the world, produced by the Khomtchouk Lab at Indiana University. In active development [since 2019](https://pubmed.ncbi.nlm.nih.gov/?term=heartbioportal).  Currently, our GSoC projects focus on two main tools:
+HeartBioPortal is the largest cardiovascular disease genetics database in the world, produced by the [Khomtchouk Lab](https://luddy.indianapolis.iu.edu/contact/profile/bohdan-khomtchouk) at Indiana University. In active development [since 2019](https://pubmed.ncbi.nlm.nih.gov/?term=heartbioportal).  Currently, our GSoC projects focus on two main tools:
 ### PathwayGen
 A JavaScript library for generating interactive metabolic pathway diagrams with SVG. It specializes in creating visual representations of biochemical pathways, including compounds, enzymes, and their relationships.
 
