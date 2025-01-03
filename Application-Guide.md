@@ -2,7 +2,7 @@
 
 ## Before Applying
 1. Join our community:
-   - Introduce yourself on Discord
+   - Introduce yourself on Slack
    - Start exploring our codebase
    - Ask questions and engage with mentors
 
@@ -19,7 +19,7 @@ Your proposal should include:
 - Name
 - University/College (if applicable)
 - GitHub username
-- Discord username
+- Slack username
 - Email address
 - Time zone
 - Available hours per week

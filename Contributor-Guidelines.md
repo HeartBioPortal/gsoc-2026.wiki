@@ -1,9 +1,8 @@
 # Contributor Guidelines
 
 ## Communication
-- Join our [Discord server](https://discord.gg/yourdiscord)
-- Subscribe to our [mailing list](link-to-mailing-list)
-- Follow our [blog](link-to-blog)
+- Join our [Slack server]()
+- Follow our [blog](https://heartbioportal.com/blog)
 
 ## Development Setup
 ### PathwayGen Setup

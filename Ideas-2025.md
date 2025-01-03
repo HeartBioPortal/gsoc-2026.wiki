@@ -91,14 +91,14 @@ Implement a memory-efficient indexing system for Extractor that allows quick acc
 - Write documentation and usage examples
 
 **Potential Mentors:**
-- [Mentor Name 7] - Performance Optimization Specialist
+- [Bohdan Khomtchouk] - Performance Optimization Specialist
 - [Mentor Name 8] - Extractor Maintainer
 
 ## Getting Started
 
 ### Communication
 - **Mailing List:** [link to mailing list]
-- **Discord Server:** [link to Discord]
+- **Slack Server:** [link to Slack]
 - **Development Forum:** [link to forum]
 
 ### Resources
@@ -108,7 +108,7 @@ Implement a memory-efficient indexing system for Extractor that allows quick acc
 - [Development Setup Guide](link)
 
 ### Application Process
-1. Join our Discord server and introduce yourself
+1. Join our Slack server and introduce yourself
 2. Pick a project that interests you
 3. Discuss your approach with potential mentors
 4. Submit your proposal using our [Application Template](link)
@@ -139,7 +139,7 @@ We evaluate applications based on:
 - May 27: Coding Begins
 - August 26: Final Evaluations Due
 
-For any questions, please reach out to us on Discord or through our mailing list.
+For any questions, please reach out to us on Slack or heartbioportal@gmail.com.
 
 ---
 *Last updated: January 1, 2025*
