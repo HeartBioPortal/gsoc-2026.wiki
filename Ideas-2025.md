@@ -98,7 +98,7 @@ Implement a memory-efficient indexing system for Extractor that allows quick acc
 
 ### Communication
 - **Mailing List:** [link to mailing list]
-- **Slack Server:** [link to Slack]
+- **Slack Server:** [https://khomtchouklab.slack.com/archives/C086LFHDE9M]
 - **Development Forum:** [link to forum]
 
 ### Resources
